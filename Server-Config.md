@@ -1,4 +1,4 @@
-The server config file allows the configuration of per-world settings. Each world folder has a server config file at `<world folder>/serverconfig/bagofyurting-server.toml`; this file is generated when the world first generates.
+The server config file allows the configuration of per-world settings. Each world folder has a server config file at `<worldfolder>/serverconfig/bagofyurting-server.toml`; this file is generated when the world first generates.
 
 Changes to the server config file are automatically noticed by forge's file watcher, and take effect immediately if the world is currently running.
 
