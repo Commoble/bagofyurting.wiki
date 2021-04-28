@@ -26,4 +26,4 @@ The default config file is as follows:
 ## History
 | Version | Changelog
 | --- | -
-| 1.0.0.0 | Added `minimum_permission_to_yurt_unyurtable_blocks and `creative_upgrade_iteration` fields
+| 1.0.0.0 | Added `minimum_permission_to_yurt_unyurtable_blocks` and `creative_upgrade_iteration` fields
