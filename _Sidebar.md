@@ -3,6 +3,7 @@
   * [Bag of Yurting](https://github.com/Commoble/bagofyurting/wiki/Bag-of-Yurting)
 
 ## Configuration
+* [Client Config](https://github.com/Commoble/bagofyurting/wiki/Client-Config)
 * [Server Config](https://github.com/Commoble/bagofyurting/wiki/Server-Config)
 
 ## Pack Development
