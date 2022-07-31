@@ -1,3 +1,13 @@
+```
+This documentation is no longer valid as of 1.19.1-3.0.0.0;
+the API has been removed for maintainability.
+
+Blockentities that work in vanilla structure NBT should generally be compatible with Bag of Yurting.
+Blocks that don't should be blacklisted via the tags by mods/modpacks to prevent problems.
+
+The API documentation has been left as-is for archival purposes.
+```
+
 Bag of Yurting adds several API features for improving mod compatibility.
 
 | Contents
@@ -145,4 +155,5 @@ public interface BlockDataDeserializer<T>
 
 | Version | Changelog
 | --- | -
+| 1.19.1-3.0.0.0 | Removed API
 | 1.16.4-1.2.0.0 | Added API
